@@ -1,0 +1,7 @@
+file,sha256,rows,sites,columns
+evaluation/retrospective/query.csv,66520274ea3d613f5caee8b0d1da429e0d31dd430f20b06668f6b57acb105a3c,2296,15,site|time|ta_k|lst_k|wind|vpd_kpa|sw|lw|lai|wr|ws|h_c_m|et_factor
+evaluation/retrospective/history.csv,d61cd11568108af53746a9d3c4c2eb7ecfe213ac1700d21b091c144bcf7f0050,3058,15,site|time|lst_k|wr|ws|sw|lw
+evaluation/bil/query.csv,126fda5945c7af6d7427f4edc5000f0e9c0f826218259b63256d9cfd072a7f26,443,1,site|time|ta_k|lst_k|wind|vpd_kpa|sw|lw|lai|wr|ws|h_c_m|et_factor
+evaluation/bil/history.csv,dcfeed563c22f88b26753a3ffe952212f5a1cb4d0a5baf27809fb55b2f14e807,607,1,site|time|lst_k|wr|ws|sw|lw
+evaluation/geographic/query.csv,eaa080ccfe297a3e8380be37571b91806cec647e3483996758d329b649acb7c8,309,6,site|time|ta_k|lst_k|wind|vpd_kpa|sw|lw|lai|wr|ws|h_c_m|et_factor
+evaluation/geographic/history.csv,44099b442503ffb899d069b2660b7244529d2cc94a6cc08c3d74ea11451c8372,360,7,site|time|lst_k|wr|ws|sw|lw

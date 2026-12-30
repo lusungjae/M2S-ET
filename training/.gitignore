@@ -1,0 +1,17 @@
+# Keep licensed training inputs, historical observations and experiment products outside Git.
+**/inputs/**/*.csv
+**/inputs/**/*.json
+**/inputs/shortwave/
+**/protocol/PLAN.md
+**/protocol/matched/
+**/protocol/schedules/
+**/protocol/*seal.json
+**/C/libraries/
+**/Supplementary_Data_*
+**/runs/
+**/results/
+**/checks/
+**/logs/
+*.npz
+*.npy
+__pycache__/

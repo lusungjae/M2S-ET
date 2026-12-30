@@ -1,0 +1,73 @@
+{
+  "scope": "Development only. 180 Aqua meteorological drivers. Freeze radiation and code before evaluating any alternative. All numerical arrays float64.",
+  "units": "S and all radiation/flux quantities W m^-2, T in K, solar zenith degrees, p_hPa = pressure_pa/100.",
+  "common": "mu=cos(sza), m=1/mu. beta=(0.185,0.06), w=1320*10^(-1.195+0.4459*log10(z)-0.0345*log10(z)^2). Bv=Cv*exp(-0.185*m*p/p0)*mu. Bn=(Cn*exp(-0.06*m*p/p0)-w)*mu. Clip all four potential fluxes to >=0. Leave original calculation of fractional beam, diffuse and directional geometry unchanged. Visible/NIR fractions from positive potential totals. Direct fractions computed per band with exponent .6667, clipped to [0,1], then weighted into broadband direct fraction used in both bands of Campbell calculation. Retain frozen LAI, cover, optics, emissivity, atmospheric conditions and longwave terms.",
+  "branches": {
+    "original": {
+      "p0": 1313.25,
+      "Cv": 599.94,
+      "Cn": 720.06,
+      "z": "mu",
+      "dv": "horizontal",
+      "dn": "visible_subtracted",
+      "solver": true
+    },
+    "alternative": {
+      "p0": 1013.25,
+      "Cv": 600,
+      "Cn": 720,
+      "z": "m",
+      "dv": "outer_projection",
+      "dn": "outer_projection",
+      "solver": true
+    },
+    "horizontal": {
+      "p0": 1013.25,
+      "Cv": 599.94,
+      "Cn": 720.06,
+      "z": "m",
+      "dv": "horizontal",
+      "dn": "horizontal",
+      "solver": true
+    },
+    "targeted": {
+      "p0": 1013.25,
+      "Cv": 599.94,
+      "Cn": 720.06,
+      "z": "mu",
+      "dv": "horizontal",
+      "dn": "nir_subtracted",
+      "solver": true
+    },
+    "pressure_only": {
+      "p0": 1013.25,
+      "Cv": 599.94,
+      "Cn": 720.06,
+      "z": "mu",
+      "dv": "horizontal",
+      "dn": "visible_subtracted",
+      "solver": false
+    },
+    "nir_only": {
+      "p0": 1313.25,
+      "Cv": 599.94,
+      "Cn": 720.06,
+      "z": "mu",
+      "dv": "horizontal",
+      "dn": "nir_subtracted",
+      "solver": false
+    }
+  },
+  "dv": {
+    "horizontal": "0.4*(Cv*mu-Bv)",
+    "outer_projection": "0.4*(Cv-Bv)*mu"
+  },
+  "dn": {
+    "visible_subtracted": "0.6*(Cn*mu-Bv-w)",
+    "nir_subtracted": "0.6*(Cn*mu-Bn-w)",
+    "horizontal": "0.6*((Cn-w)*mu-Bn)",
+    "outer_projection": "0.6*(Cn-Bn-w)*mu"
+  },
+  "source_note": "Weiss & Norman (1985) pp.207-208 Eqs.1-6 as transcribed and independently reproduced in later sources for alternative; horizontal follows the consistent-plane projection documented by Zhang et al. (2020), Eqs.28-33 with the archived pyTSEB band constants. Only the potential radiation block is varied.",
+  "comparison": "Report potential, band-specific and actual broadband-adjusted band fluxes, absorbed canopy and soil shortwave, total net radiation, solved temperatures, H, LE. Check conservation using weighted reflection of nontransmitted light and soil-reflected transmitted light. Forcing-site-days equal within and across all observations; report separate site rows. Mean changes (branch - original), mean absolute change, RMS change, signed 5/50/95% quantiles, extreme absolute changes. Rescreen independently with same ordered candidates and cutoffs. Compare original fixed 3260 trials, and rescreened attempts, common passes, common paired and selected sets, retained libraries, and all status changes. Report all differences in sample composition; no imputation."
+}

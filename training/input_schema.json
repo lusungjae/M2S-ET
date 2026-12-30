@@ -1,0 +1,1488 @@
+[
+  {
+    "path": "R4_validation/inputs/external/Abr/history.csv",
+    "rows": 114,
+    "header": [
+      "site",
+      "time",
+      "lst_k",
+      "wr",
+      "ws",
+      "sw",
+      "lw"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/Abr/query.csv",
+    "rows": 114,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/Abr/references.csv",
+    "rows": 342,
+    "header": [
+      "fold",
+      "site",
+      "time",
+      "simulation",
+      "sources",
+      "hist_count",
+      "history"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/ES_Cnd_early/history.csv",
+    "rows": 111,
+    "header": [
+      "site",
+      "time",
+      "lst_k",
+      "wr",
+      "ws",
+      "sw",
+      "lw"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/ES_Cnd_early/query.csv",
+    "rows": 30,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/ES_Cnd_early/references.csv",
+    "rows": 90,
+    "header": [
+      "fold",
+      "site",
+      "time",
+      "simulation",
+      "sources",
+      "hist_count",
+      "history"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/FBn/history.csv",
+    "rows": 78,
+    "header": [
+      "site",
+      "time",
+      "lst_k",
+      "wr",
+      "ws",
+      "sw",
+      "lw"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/FBn/query.csv",
+    "rows": 77,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/FBn/references.csv",
+    "rows": 231,
+    "header": [
+      "fold",
+      "site",
+      "time",
+      "simulation",
+      "sources",
+      "hist_count",
+      "history"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/FR_Aur_early/history.csv",
+    "rows": 22,
+    "header": [
+      "site",
+      "time",
+      "lst_k",
+      "wr",
+      "ws",
+      "sw",
+      "lw"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/FR_Aur_early/query.csv",
+    "rows": 6,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/FR_Aur_early/references.csv",
+    "rows": 18,
+    "header": [
+      "fold",
+      "site",
+      "time",
+      "simulation",
+      "sources",
+      "hist_count",
+      "history"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/Pzb/history.csv",
+    "rows": 92,
+    "header": [
+      "site",
+      "time",
+      "lst_k",
+      "wr",
+      "ws",
+      "sw",
+      "lw"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/Pzb/query.csv",
+    "rows": 89,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/Pzb/references.csv",
+    "rows": 267,
+    "header": [
+      "fold",
+      "site",
+      "time",
+      "simulation",
+      "sources",
+      "hist_count",
+      "history"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/additional/history.csv",
+    "rows": 56,
+    "header": [
+      "site",
+      "time",
+      "lst_k",
+      "wr",
+      "ws",
+      "sw",
+      "lw"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/additional/query.csv",
+    "rows": 2,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/additional/references.csv",
+    "rows": 6,
+    "header": [
+      "fold",
+      "site",
+      "time",
+      "simulation",
+      "sources",
+      "hist_count",
+      "history"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/batch_index.csv",
+    "rows": 365,
+    "header": [
+      "Site",
+      "Date",
+      "Sample"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/extension/history.csv",
+    "rows": 633,
+    "header": [
+      "site",
+      "time",
+      "lst_k",
+      "wr",
+      "ws",
+      "sw",
+      "lw"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/extension/query.csv",
+    "rows": 163,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/extension/references.csv",
+    "rows": 489,
+    "header": [
+      "fold",
+      "site",
+      "time",
+      "simulation",
+      "sources",
+      "hist_count",
+      "history"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/fold_weights.csv",
+    "rows": 31,
+    "header": [
+      "window",
+      "site",
+      "fold",
+      "n_query",
+      "n_weight",
+      "d0",
+      "weight",
+      "verified_links",
+      "empty_history"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/scored_index.csv",
+    "rows": 365,
+    "header": [
+      "window",
+      "batch",
+      "site",
+      "time",
+      "date",
+      "sample",
+      "origin",
+      "h_c_m",
+      "wr",
+      "et_factor",
+      "query_row",
+      "window_row"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/separate/history.csv",
+    "rows": 338,
+    "header": [
+      "site",
+      "time",
+      "lst_k",
+      "wr",
+      "ws",
+      "sw",
+      "lw"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/separate/query.csv",
+    "rows": 1,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/separate/references.csv",
+    "rows": 1,
+    "header": [
+      "fold",
+      "site",
+      "time",
+      "simulation",
+      "sources",
+      "hist_count",
+      "history"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/separate/weight_query.csv",
+    "rows": 72,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/external/windows.csv",
+    "rows": 10,
+    "header": [
+      "window",
+      "batch",
+      "site",
+      "n_query",
+      "n_history",
+      "n_scored",
+      "query",
+      "history",
+      "height_source",
+      "folds"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/original/regional_flux_stage16/data/history.csv",
+    "rows": 666,
+    "header": [
+      "site",
+      "time",
+      "lst_k",
+      "wr",
+      "ws",
+      "sw",
+      "lw"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/original/regional_flux_stage16/data/real.csv",
+    "rows": 180,
+    "header": [
+      "site",
+      "time",
+      "date",
+      "sensor",
+      "year",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "fc",
+      "wr",
+      "ws",
+      "pressure_pa",
+      "ea_kpa",
+      "h_c",
+      "h_c_m",
+      "vza",
+      "sza",
+      "fg",
+      "snc",
+      "sns",
+      "emis_c",
+      "emis_s",
+      "albl",
+      "taudl",
+      "f_theta",
+      "rnc",
+      "rns",
+      "rn",
+      "g",
+      "h_pt",
+      "le_pt",
+      "pt_valid",
+      "pt_reason",
+      "h_obs",
+      "le_obs",
+      "et_obs",
+      "sw_day",
+      "et_factor",
+      "record_id",
+      "theta_root",
+      "theta_surface",
+      "latitude",
+      "longitude",
+      "landcover"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/original/regional_flux_stage16/examples/ES_LM1_query.csv",
+    "rows": 66,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/original/regional_flux_stage16/examples/ES_LgS_query.csv",
+    "rows": 46,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/original/regional_flux_stage16/examples/FR_Pue_query.csv",
+    "rows": 68,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/original/regional_flux_stage16/prior/ES_LM1.csv",
+    "rows": 1824,
+    "header": [
+      "held",
+      "task",
+      "family_id",
+      "pair",
+      "slot",
+      "row_id",
+      "sensor",
+      "process",
+      "template_id",
+      "template_site",
+      "source",
+      "time",
+      "h_c",
+      "pressure_pa",
+      "ta_k",
+      "wind",
+      "vpd_kpa",
+      "ea_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "fc",
+      "wr",
+      "ws",
+      "snc",
+      "sns",
+      "emis_c",
+      "emis_s",
+      "f_theta",
+      "albl",
+      "taudl",
+      "ell",
+      "b",
+      "rc",
+      "rs",
+      "status",
+      "residual",
+      "nfev",
+      "retries",
+      "lst_k",
+      "rn",
+      "g",
+      "rnc",
+      "rns",
+      "h_obs",
+      "le_obs",
+      "lec",
+      "les",
+      "hc",
+      "hs"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/original/regional_flux_stage16/prior/ES_LgS.csv",
+    "rows": 1824,
+    "header": [
+      "held",
+      "task",
+      "family_id",
+      "pair",
+      "slot",
+      "row_id",
+      "sensor",
+      "process",
+      "template_id",
+      "template_site",
+      "source",
+      "time",
+      "h_c",
+      "pressure_pa",
+      "ta_k",
+      "wind",
+      "vpd_kpa",
+      "ea_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "fc",
+      "wr",
+      "ws",
+      "snc",
+      "sns",
+      "emis_c",
+      "emis_s",
+      "f_theta",
+      "albl",
+      "taudl",
+      "ell",
+      "b",
+      "rc",
+      "rs",
+      "status",
+      "residual",
+      "nfev",
+      "retries",
+      "lst_k",
+      "rn",
+      "g",
+      "rnc",
+      "rns",
+      "h_obs",
+      "le_obs",
+      "lec",
+      "les",
+      "hc",
+      "hs"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/original/regional_flux_stage16/prior/FR_Pue.csv",
+    "rows": 1824,
+    "header": [
+      "held",
+      "task",
+      "family_id",
+      "pair",
+      "slot",
+      "row_id",
+      "sensor",
+      "process",
+      "template_id",
+      "template_site",
+      "source",
+      "time",
+      "h_c",
+      "pressure_pa",
+      "ta_k",
+      "wind",
+      "vpd_kpa",
+      "ea_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "fc",
+      "wr",
+      "ws",
+      "snc",
+      "sns",
+      "emis_c",
+      "emis_s",
+      "f_theta",
+      "albl",
+      "taudl",
+      "ell",
+      "b",
+      "rc",
+      "rs",
+      "status",
+      "residual",
+      "nfev",
+      "retries",
+      "lst_k",
+      "rn",
+      "g",
+      "rnc",
+      "rns",
+      "h_obs",
+      "le_obs",
+      "lec",
+      "les",
+      "hc",
+      "hs"
+    ]
+  },
+  {
+    "path": "R4_validation/inputs/original/regional_flux_stage17/runs/v1/scales.csv",
+    "rows": 9,
+    "header": [
+      "held",
+      "sources",
+      "n",
+      "days",
+      "scale",
+      "masked",
+      "seed",
+      "idx_sha256"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/Abr/history.csv",
+    "rows": 114,
+    "header": [
+      "site",
+      "time",
+      "lst_k",
+      "wr",
+      "ws",
+      "sw",
+      "lw"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/Abr/query.csv",
+    "rows": 114,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/Abr/references.csv",
+    "rows": 342,
+    "header": [
+      "fold",
+      "site",
+      "time",
+      "simulation",
+      "sources",
+      "hist_count",
+      "history"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/ES_Cnd_early/history.csv",
+    "rows": 111,
+    "header": [
+      "site",
+      "time",
+      "lst_k",
+      "wr",
+      "ws",
+      "sw",
+      "lw"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/ES_Cnd_early/query.csv",
+    "rows": 30,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/ES_Cnd_early/references.csv",
+    "rows": 90,
+    "header": [
+      "fold",
+      "site",
+      "time",
+      "simulation",
+      "sources",
+      "hist_count",
+      "history"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/FBn/history.csv",
+    "rows": 78,
+    "header": [
+      "site",
+      "time",
+      "lst_k",
+      "wr",
+      "ws",
+      "sw",
+      "lw"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/FBn/query.csv",
+    "rows": 77,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/FBn/references.csv",
+    "rows": 231,
+    "header": [
+      "fold",
+      "site",
+      "time",
+      "simulation",
+      "sources",
+      "hist_count",
+      "history"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/FR_Aur_early/history.csv",
+    "rows": 22,
+    "header": [
+      "site",
+      "time",
+      "lst_k",
+      "wr",
+      "ws",
+      "sw",
+      "lw"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/FR_Aur_early/query.csv",
+    "rows": 6,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/FR_Aur_early/references.csv",
+    "rows": 18,
+    "header": [
+      "fold",
+      "site",
+      "time",
+      "simulation",
+      "sources",
+      "hist_count",
+      "history"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/Pzb/history.csv",
+    "rows": 92,
+    "header": [
+      "site",
+      "time",
+      "lst_k",
+      "wr",
+      "ws",
+      "sw",
+      "lw"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/Pzb/query.csv",
+    "rows": 89,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/Pzb/references.csv",
+    "rows": 267,
+    "header": [
+      "fold",
+      "site",
+      "time",
+      "simulation",
+      "sources",
+      "hist_count",
+      "history"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/additional/history.csv",
+    "rows": 56,
+    "header": [
+      "site",
+      "time",
+      "lst_k",
+      "wr",
+      "ws",
+      "sw",
+      "lw"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/additional/query.csv",
+    "rows": 2,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/additional/references.csv",
+    "rows": 6,
+    "header": [
+      "fold",
+      "site",
+      "time",
+      "simulation",
+      "sources",
+      "hist_count",
+      "history"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/batch_index.csv",
+    "rows": 365,
+    "header": [
+      "Site",
+      "Date",
+      "Sample"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/extension/history.csv",
+    "rows": 633,
+    "header": [
+      "site",
+      "time",
+      "lst_k",
+      "wr",
+      "ws",
+      "sw",
+      "lw"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/extension/query.csv",
+    "rows": 163,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/extension/references.csv",
+    "rows": 489,
+    "header": [
+      "fold",
+      "site",
+      "time",
+      "simulation",
+      "sources",
+      "hist_count",
+      "history"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/fold_weights.csv",
+    "rows": 31,
+    "header": [
+      "window",
+      "site",
+      "fold",
+      "n_query",
+      "n_weight",
+      "d0",
+      "weight",
+      "verified_links",
+      "empty_history"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/scored_index.csv",
+    "rows": 365,
+    "header": [
+      "window",
+      "batch",
+      "site",
+      "time",
+      "date",
+      "sample",
+      "origin",
+      "h_c_m",
+      "wr",
+      "et_factor",
+      "query_row",
+      "window_row"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/separate/history.csv",
+    "rows": 338,
+    "header": [
+      "site",
+      "time",
+      "lst_k",
+      "wr",
+      "ws",
+      "sw",
+      "lw"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/separate/query.csv",
+    "rows": 1,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/separate/references.csv",
+    "rows": 1,
+    "header": [
+      "fold",
+      "site",
+      "time",
+      "simulation",
+      "sources",
+      "hist_count",
+      "history"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/separate/weight_query.csv",
+    "rows": 72,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/external/windows.csv",
+    "rows": 10,
+    "header": [
+      "window",
+      "batch",
+      "site",
+      "n_query",
+      "n_history",
+      "n_scored",
+      "query",
+      "history",
+      "height_source",
+      "folds"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/original/regional_flux_stage16/data/history.csv",
+    "rows": 666,
+    "header": [
+      "site",
+      "time",
+      "lst_k",
+      "wr",
+      "ws",
+      "sw",
+      "lw"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/original/regional_flux_stage16/data/real.csv",
+    "rows": 180,
+    "header": [
+      "site",
+      "time",
+      "date",
+      "sensor",
+      "year",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "fc",
+      "wr",
+      "ws",
+      "pressure_pa",
+      "ea_kpa",
+      "h_c",
+      "h_c_m",
+      "vza",
+      "sza",
+      "fg",
+      "snc",
+      "sns",
+      "emis_c",
+      "emis_s",
+      "albl",
+      "taudl",
+      "f_theta",
+      "rnc",
+      "rns",
+      "rn",
+      "g",
+      "h_pt",
+      "le_pt",
+      "pt_valid",
+      "pt_reason",
+      "h_obs",
+      "le_obs",
+      "et_obs",
+      "sw_day",
+      "et_factor",
+      "record_id",
+      "theta_root",
+      "theta_surface",
+      "latitude",
+      "longitude",
+      "landcover"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/original/regional_flux_stage16/examples/ES_LM1_query.csv",
+    "rows": 66,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/original/regional_flux_stage16/examples/ES_LgS_query.csv",
+    "rows": 46,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/original/regional_flux_stage16/examples/FR_Pue_query.csv",
+    "rows": 68,
+    "header": [
+      "site",
+      "time",
+      "ta_k",
+      "lst_k",
+      "wind",
+      "vpd_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "wr",
+      "ws",
+      "h_c_m",
+      "et_factor"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/original/regional_flux_stage16/prior/ES_LM1.csv",
+    "rows": 1824,
+    "header": [
+      "held",
+      "task",
+      "family_id",
+      "pair",
+      "slot",
+      "row_id",
+      "sensor",
+      "process",
+      "template_id",
+      "template_site",
+      "source",
+      "time",
+      "h_c",
+      "pressure_pa",
+      "ta_k",
+      "wind",
+      "vpd_kpa",
+      "ea_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "fc",
+      "wr",
+      "ws",
+      "snc",
+      "sns",
+      "emis_c",
+      "emis_s",
+      "f_theta",
+      "albl",
+      "taudl",
+      "ell",
+      "b",
+      "rc",
+      "rs",
+      "status",
+      "residual",
+      "nfev",
+      "retries",
+      "lst_k",
+      "rn",
+      "g",
+      "rnc",
+      "rns",
+      "h_obs",
+      "le_obs",
+      "lec",
+      "les",
+      "hc",
+      "hs"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/original/regional_flux_stage16/prior/ES_LgS.csv",
+    "rows": 1824,
+    "header": [
+      "held",
+      "task",
+      "family_id",
+      "pair",
+      "slot",
+      "row_id",
+      "sensor",
+      "process",
+      "template_id",
+      "template_site",
+      "source",
+      "time",
+      "h_c",
+      "pressure_pa",
+      "ta_k",
+      "wind",
+      "vpd_kpa",
+      "ea_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "fc",
+      "wr",
+      "ws",
+      "snc",
+      "sns",
+      "emis_c",
+      "emis_s",
+      "f_theta",
+      "albl",
+      "taudl",
+      "ell",
+      "b",
+      "rc",
+      "rs",
+      "status",
+      "residual",
+      "nfev",
+      "retries",
+      "lst_k",
+      "rn",
+      "g",
+      "rnc",
+      "rns",
+      "h_obs",
+      "le_obs",
+      "lec",
+      "les",
+      "hc",
+      "hs"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/original/regional_flux_stage16/prior/FR_Pue.csv",
+    "rows": 1824,
+    "header": [
+      "held",
+      "task",
+      "family_id",
+      "pair",
+      "slot",
+      "row_id",
+      "sensor",
+      "process",
+      "template_id",
+      "template_site",
+      "source",
+      "time",
+      "h_c",
+      "pressure_pa",
+      "ta_k",
+      "wind",
+      "vpd_kpa",
+      "ea_kpa",
+      "sw",
+      "lw",
+      "lai",
+      "fc",
+      "wr",
+      "ws",
+      "snc",
+      "sns",
+      "emis_c",
+      "emis_s",
+      "f_theta",
+      "albl",
+      "taudl",
+      "ell",
+      "b",
+      "rc",
+      "rs",
+      "status",
+      "residual",
+      "nfev",
+      "retries",
+      "lst_k",
+      "rn",
+      "g",
+      "rnc",
+      "rns",
+      "h_obs",
+      "le_obs",
+      "lec",
+      "les",
+      "hc",
+      "hs"
+    ]
+  },
+  {
+    "path": "R7/experiments/inputs/original/regional_flux_stage17/runs/v1/scales.csv",
+    "rows": 9,
+    "header": [
+      "held",
+      "sources",
+      "n",
+      "days",
+      "scale",
+      "masked",
+      "seed",
+      "idx_sha256"
+    ]
+  }
+]

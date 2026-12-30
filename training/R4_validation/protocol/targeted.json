@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-23T14:05:36.226651+00:00",
+  "lock": "ef57e063b28cc39d50a25b3b1e7f34b3799698c8e15fd86f4afd3496951d0f93",
+  "inputs": {
+    "C/libraries/targeted/ES_LgS.csv": "1570e6fce7d774c3c9b5891dbf5325731742a9c1e3ac1b004e09d10cabd46c78",
+    "C/libraries/targeted/ES_LM1.csv": "168f22c0702b09ca302ef5aafd257d2008e8b7df18c4fa7e5860d7ca6d7b2b61",
+    "C/libraries/targeted/FR_Pue.csv": "224d1fe57861e7e5c8c6b1e6afcb7ec08abb4d40f9061f5b3abf8e5e01bd5aa3",
+    "C/libraries/targeted/real.csv": "095828db21649c2089c280b9c4c5fc49969a87f1ca95d89e5b8f53da688a93ed"
+  }
+}

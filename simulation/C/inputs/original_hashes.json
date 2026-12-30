@@ -1,0 +1,16 @@
+{
+  "inputs_relative_to_experiments": {
+    "regional_flux_stage16/prior/solver_audit.csv": "2cb58cefb6eaa6ea4cd65f052d68d03236782bc788d114667b6d308f1e1c12d3",
+    "regional_flux_stage16/prior/diagnostics.json": "715f98092c861ee10b042c5f7ab90ded9695f1b5449181f03285c7ab85cc6d76",
+    "regional_flux_stage16/prior/ES_LM1.csv": "2cdfbf8fc94cde68bdb13b8dba8ade957b29b9d3d12fb7366c68f932871d50bd",
+    "regional_flux_stage16/prior/ES_LgS.csv": "73aed6db5e4e4ceed8f13bac33f5bdb07f0072e74ffdd92a9a1fc75c326e1315",
+    "regional_flux_stage16/prior/FR_Pue.csv": "e8cc2825f8a8560e2c41d0f4a314587de366b7c8a305bd6f473fb1a11a0905f9",
+    "regional_flux_stage24/method/training/physics.py": "26d057b6f1ee02f709a644de6a0b849dec4f8828a6de2c5d1586d01ae00de09b",
+    "regional_flux_stage24/method/training/source_tasks.py": "5236353fb57cb8f44a86d0f0e3169c9b49ff36fa1557123911229b7bbdf946b0"
+  },
+  "local": {
+    "screening.csv.gz": "9cc5485a44325a1feb1ece222943d6bf8f96bd2a29ced0a432b2d78408c04ce6",
+    "retained.csv.gz": "1f73e9df3f79b44550a9fe737eb98fc0d14169d9836c7a7bc45a6c3905f7f8eb",
+    "verified_lines.txt": "2c783584dd9fd09e972d4f6426f9c66e0e04e3a9413d2a5e35df302b05ded664"
+  }
+}

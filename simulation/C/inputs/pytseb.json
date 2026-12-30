@@ -1,0 +1,66 @@
+{
+  "release": "v2.5.1",
+  "official": "https://github.com/hectornieto/pyTSEB/releases/tag/v2.5.1",
+  "upstream": "c0e60e051a991b2cd814cfebfa09e031ddf3efd3",
+  "local_commit": "c8bf051234f2c4d1023dafc856d0645ba9684ac1",
+  "local_parent": "c0e60e051a991b2cd814cfebfa09e031ddf3efd3",
+  "input_metadata_commit": "c8bf051234f2c4d1023dafc856d0645ba9684ac1",
+  "radiation_blob": "98f752cd2bed8f1d48c43293955dde36690921e6",
+  "prior_occurrence": {
+    "1313.25": "34255961eb7384a02d85df3fcac1c1f9230b52f5 2017-09-28",
+    "Sco_nir * coszen[i] - Rdirvis[i]": "34255961eb7384a02d85df3fcac1c1f9230b52f5 2017-09-28"
+  },
+  "code_changes": [
+    "pyTSEB/PyTSEB.py",
+    "pyTSEB/TSEB.py",
+    "pyTSEB/TSEB_PT_consistent.py"
+  ],
+  "source_checks": {
+    "pyTSEB/pyTSEB/net_radiation.py": {
+      "sha256": "1ae553c5099f1547a5a17ab6cd8c07a9289cd105f2d460b38cb3498e1dba6db6",
+      "in_input_manifest": true
+    },
+    "pyTSEB/pyTSEB/TSEB_PT_consistent.py": {
+      "sha256": "3a903098e4315e5cc24f81b8685d896789b267635b572d63f12168ce4183fbc6",
+      "in_input_manifest": true
+    },
+    "pyTSEB/pyTSEB/clumping_index.py": {
+      "sha256": "8f382e30ab3f859d700a4041462c5f2c70a77032d52abb0cbaf7480ec8885a6f",
+      "in_input_manifest": true
+    },
+    "tseb_pinc_clean/configs/paper_scale_partitioned_tseb_v2.yaml": {
+      "sha256": "648243296d5eed3e823b3618fcaf6a27447b65ba4391cef55b7f866d674ae6cc",
+      "in_input_manifest": true
+    },
+    "tseb_pinc_clean/src/tseb_pinc/tseb_sm_independent_context_v1.py": {
+      "sha256": "3823d9c4fd1238b3670ef188a0ab897372d8931af4ce38448cdab98518157ccf",
+      "in_input_manifest": true
+    },
+    "ts_pinn_joint/scripts/prepare_inputs.py": {
+      "sha256": "ab571afba1ab6b6c821f39a5bd8cf85ea3929e12fb599450a7a64bbccf79831d",
+      "in_input_manifest": true
+    },
+    "ts_pinn_joint/scripts/prepare_reference.py": {
+      "sha256": "5a802bc9796eb211b27d26a7f9fc24d61302e73824a6ac75e3d46836c606ce84",
+      "in_input_manifest": false
+    }
+  },
+  "original_observation_table_sha256": "2133f3d38556b574c31fc5e0ca8077b9f0b429935b7aeae93ead436a693cdd50",
+  "original_pt_table_sha256": "e555029690bdac87e4ffc4ee1f40d9df15b3a970dfe2d6d8eab85676739b5728",
+  "max_abs_input_discrepancy": {
+    "input__p": 2.2737367544323206e-13,
+    "input__SZA": 7.105427357601002e-15,
+    "input__S_dn": 1.1368683772161603e-13,
+    "input__LAI": 2.220446049250313e-16,
+    "input__f_c": 5.551115123125783e-17,
+    "input__VZA": 0.0,
+    "input__w_C": 0.0,
+    "input__x_LAD": 0.0,
+    "physics__Sn_C": 0.0,
+    "physics__Sn_S": 0.0
+  },
+  "local_sha256": {
+    "pt_components.csv": "86a55b2a43eafd83a54575ca9396937e198e80112e7ee1f76263bcfa9a35baa4",
+    "verified_lines.txt": "c933485d31b88a188df1fbf5c4169ac4380b8246e9ee18fce44fb6b32a29c159"
+  }
+}
