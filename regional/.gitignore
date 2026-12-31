@@ -1,0 +1,10 @@
+# Site observations, simulated reference tables and processed grids stay local.
+/inputs/
+/prior/
+/references/
+/training/
+/sources/**/*.parquet
+/sources/**/*.zip
+/outputs/
+/runs/
+__pycache__/

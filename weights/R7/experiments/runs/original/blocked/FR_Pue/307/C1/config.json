@@ -1,0 +1,70 @@
+{
+  "branch": "original",
+  "split": "blocked",
+  "held": "FR_Pue",
+  "seed": 307,
+  "arm": "C1",
+  "protocol_sha256": "3b5830d64e327b5806e9e62d1367c3b9abf29a2c0fb782cf0e85a08d176f03b3",
+  "contract": {
+    "baseline": "R6.3 Original",
+    "arms": [
+      "C1",
+      "C2"
+    ],
+    "B1": "A3 (identical run)",
+    "branches": [
+      "original"
+    ],
+    "folds": [
+      "ES_LM1",
+      "ES_LgS",
+      "FR_Pue"
+    ],
+    "seeds": [
+      42,
+      103,
+      211,
+      307,
+      419
+    ],
+    "split": [
+      "main",
+      "blocked"
+    ],
+    "blocked_branch": "original",
+    "batch_size": 48,
+    "phase1": 350,
+    "phase2": 100,
+    "training_device": "cpu single thread per fit",
+    "torch": "2.3.1",
+    "numpy": "1.24.3",
+    "parameter_count": 22148,
+    "loss": "Stage 16 objective. Stage 17 daily observation term on every observation update.",
+    "clip": 2,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0001,
+    "lr": [
+      0.002,
+      0.001
+    ],
+    "eta_min_ratio": 0.1,
+    "restart": true,
+    "checkpoints": "monitor every 25 updates and all phase endpoints, retain final only and phase1 state",
+    "model_selection": "fixed endpoint, no early stopping or searches, no external validation until all endpoints sealed",
+    "scoring": "R3 site-equal raw primary, unchanged matched closure secondary",
+    "separate": "2016-04-06 ES-LM1",
+    "comparison": "C1-A3, C2-A3, C2-A2, C1-A2, C2-C1, plus prior contrasts",
+    "threshold": 0.35,
+    "C1": "Target-only regression. Matched A3 simulated query batches. Skip context path during prefix only. Restore full references for fine-tuning and prediction.",
+    "C2": "Matched A2 tower updates, no simulated bank during either phase or inference. Preserve tower references and history."
+  },
+  "scale": 2.478142829888558,
+  "source_rows": 100,
+  "validation_days": 12,
+  "sim_rows": 456,
+  "init_sha256": "d6ef6038cceb7398e73baa916c5412920b3db79b4332d66b501c1257b6c6c1e6",
+  "batch_sha256": "82313dfa2acd880add1ddb70a3486cfb4a95af97c027fe1664edd6872fa90680",
+  "first_batches_sha256": null,
+  "targets_sha256": "0b2ec6aa35b106d1a7fc359217f89c48f4f1c4b22599cf1fc93ae90108487eb4",
+  "total": 450
+}

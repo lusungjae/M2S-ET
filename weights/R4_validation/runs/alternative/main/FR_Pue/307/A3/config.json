@@ -1,0 +1,77 @@
+{
+  "branch": "alternative",
+  "split": "main",
+  "held": "FR_Pue",
+  "seed": 307,
+  "arm": "A3",
+  "protocol_sha256": "383cb60fdea23b0b786cdf78adee04a6e38b10da65681e4e25729ac3f7b1490d",
+  "contract": {
+    "baseline": "R3",
+    "arms": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "B2",
+      "B3"
+    ],
+    "B1": "A3 (identical run)",
+    "branches": [
+      "original",
+      "alternative",
+      "targeted",
+      "horizontal"
+    ],
+    "folds": [
+      "ES_LM1",
+      "ES_LgS",
+      "FR_Pue"
+    ],
+    "seeds": [
+      42,
+      103,
+      211,
+      307,
+      419
+    ],
+    "split": [
+      "main",
+      "blocked"
+    ],
+    "blocked_branch": "original",
+    "batch_size": 48,
+    "phase1": 350,
+    "phase2": 100,
+    "training_device": "cpu single thread per fit",
+    "torch": "2.3.1",
+    "numpy": "1.24.3",
+    "parameter_count": 22148,
+    "loss": "Stage 16 objective. Stage 17 daily observation term on every observation update.",
+    "clip": 2,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0001,
+    "lr": [
+      0.002,
+      0.001
+    ],
+    "eta_min_ratio": 0.1,
+    "restart": true,
+    "checkpoints": "monitor every 25 updates and all phase endpoints, retain final only and phase1 state",
+    "model_selection": "fixed endpoint, no early stopping or searches, no external validation until all endpoints sealed",
+    "scoring": "R3 site-equal raw primary, unchanged matched closure secondary",
+    "separate": "2016-04-06 ES-LM1",
+    "comparison": "A1-A3,A2-A3,A4-A3,B2-A3,B3-A3,A1-A2,original-others paired arms",
+    "threshold": 0.35
+  },
+  "scale": 2.464845819674844,
+  "source_rows": 112,
+  "validation_days": 68,
+  "sim_rows": 1824,
+  "init_sha256": "d6ef6038cceb7398e73baa916c5412920b3db79b4332d66b501c1257b6c6c1e6",
+  "batch_sha256": "f9f9ed4e3bd4dec5c85e8853f908ba1477931cc70b14679db025c4941b0df44f",
+  "first_batches_sha256": null,
+  "targets_sha256": "6e967388a4bdf2f2a2a160af2c4651586fbeb5da05e1b713775289deb6b23995",
+  "references_sha256": "03aa28dad3f18fe762a0728fd25042c7f679617f29d375e8559e5e237b2b1806",
+  "label_shuffle_sha256": null,
+  "total": 450
+}

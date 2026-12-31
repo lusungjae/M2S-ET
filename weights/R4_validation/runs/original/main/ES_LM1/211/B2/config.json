@@ -1,0 +1,77 @@
+{
+  "branch": "original",
+  "split": "main",
+  "held": "ES_LM1",
+  "seed": 211,
+  "arm": "B2",
+  "protocol_sha256": "1a835bb73711ebf981506abc59d848c541e400875026bf6dfcce9c93db1d8935",
+  "contract": {
+    "baseline": "R3",
+    "arms": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "B2",
+      "B3"
+    ],
+    "B1": "A3 (identical run)",
+    "branches": [
+      "original",
+      "alternative",
+      "targeted",
+      "horizontal"
+    ],
+    "folds": [
+      "ES_LM1",
+      "ES_LgS",
+      "FR_Pue"
+    ],
+    "seeds": [
+      42,
+      103,
+      211,
+      307,
+      419
+    ],
+    "split": [
+      "main",
+      "blocked"
+    ],
+    "blocked_branch": "original",
+    "batch_size": 48,
+    "phase1": 350,
+    "phase2": 100,
+    "training_device": "cpu single thread per fit",
+    "torch": "2.3.1",
+    "numpy": "1.24.3",
+    "parameter_count": 22148,
+    "loss": "Stage 16 objective. Stage 17 daily observation term on every observation update.",
+    "clip": 2,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0001,
+    "lr": [
+      0.002,
+      0.001
+    ],
+    "eta_min_ratio": 0.1,
+    "restart": true,
+    "checkpoints": "monitor every 25 updates and all phase endpoints, retain final only and phase1 state",
+    "model_selection": "fixed endpoint, no early stopping or searches, no external validation until all endpoints sealed",
+    "scoring": "R3 site-equal raw primary, unchanged matched closure secondary",
+    "separate": "2016-04-06 ES-LM1",
+    "comparison": "A1-A3,A2-A3,A4-A3,B2-A3,B3-A3,A1-A2,original-others paired arms",
+    "threshold": 0.35
+  },
+  "scale": 2.49272148128069,
+  "source_rows": 114,
+  "validation_days": 66,
+  "sim_rows": 1824,
+  "init_sha256": "463c1bcaab3192f70b756295cbdb4fd3d1ccff8fbd77106f56c6540739c8cc57",
+  "batch_sha256": "2cf6f10748a8ca625a90ab5da7e579005f1633c0d0abf6d53f88526022a3b390",
+  "first_batches_sha256": null,
+  "targets_sha256": "6303e25ebb14fa81c07305ef549d6001007fd6c4eb11f5200103d3643b683141",
+  "references_sha256": "fd239acb64c611fbb752f8c07f705a160210d4d77916afaa6aa76548e39c707f",
+  "label_shuffle_sha256": null,
+  "total": 450
+}

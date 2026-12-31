@@ -1,0 +1,9 @@
+area,file,rows,columns
+france,grid.parquet,24576,record_id|row|col|longitude|latitude|x_center_m|y_center_m|grid_crs|grid_resolution_m|date|lst_k|lai|fc|landcover|h_c_m|elevation_m|time|lst_valid_area_fraction|vegetation_valid_area_fraction|satellite_tseb_ready|satellite_tseb_reason|ta_k|wind|ea|sw|lw|u10|v10|theta_surface|swvl2|swvl3|theta_root|z_T|z_u|sw_day|daily_et_factor_mm_per_day_per_w_m2|era5_attach_valid|daily_et_conversion_valid|tseb_input_ready|tseb_input_reason|is_permanent_spatial_holdout|tower_data_read|site|et_factor|vpd_kpa|wp|field_capacity|dominant_slt|wr|ws|class|reason_code|history_ok|window_count|reason|valid|dry
+france,available_energy.parquet,12610,record_id|baseline_success|rn|g|rnc|rns
+france,query.csv,12610,site|time|ta_k|lst_k|wind|vpd_kpa|sw|lw|lai|wr|ws|h_c_m|et_factor
+france,history.csv,19774,site|time|lst_k|wr|ws|sw|lw
+spain,grid.parquet,24576,record_id|row|col|longitude|latitude|x_center_m|y_center_m|grid_crs|grid_resolution_m|date|lst_k|lai|fc|landcover|h_c_m|elevation_m|time|lst_valid_area_fraction|vegetation_valid_area_fraction|satellite_tseb_ready|satellite_tseb_reason|ta_k|wind|ea|sw|lw|u10|v10|theta_surface|swvl2|swvl3|theta_root|z_T|z_u|sw_day|daily_et_factor_mm_per_day_per_w_m2|era5_attach_valid|daily_et_conversion_valid|tseb_input_ready|tseb_input_reason|is_permanent_spatial_holdout|tower_data_read|site|et_factor|vpd_kpa|wp|field_capacity|dominant_slt|wr|ws|class|reason_code|history_ok|window_count|reason|valid|dry
+spain,available_energy.parquet,5490,record_id|baseline_success|rn|g|rnc|rns
+spain,query.csv,5490,site|time|ta_k|lst_k|wind|vpd_kpa|sw|lw|lai|wr|ws|h_c_m|et_factor
+spain,history.csv,8262,site|time|lst_k|wr|ws|sw|lw

@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-23T13:59:03.362445+00:00",
+  "runner": "replay_v2.py",
+  "versions": {
+    "numpy": "2.2.6"
+  },
+  "sha256": {
+    "libblas.dll": "baeb5b4f003c951d005cfb8756ffa0cf3ba373991b30a7d29934243195918772",
+    "libcblas.dll": "5b416cc5688d41aa85103cdefa2b8cf2b28ff5b01f85c5a37ae76b41c031ff98",
+    "libiomp5md.dll": "d354f429a3759dcd51308026bb601e9645ff20192340fd60a67416df1e5f7122",
+    "liblapack.dll": "ee8cc05af9be4dd82349c5bdcbfc19b0ac111693a46e41dc561bcc469d758dc1",
+    "mkl_core.2.dll": "96080d61cb5c2b4505e02ea3f7e5ac78f6328a526f0e9adf1294bac2bb679183",
+    "mkl_rt.2.dll": "95844d971f88ad0acaf07bcb13762e53a5b9bc5c1b1fab65c3a7639c2103cb7d",
+    "mkl_scalapack_ilp64.2.dll": "7e49faf5dfde8c2a4e19c419be5aa976039e6f01c2409ef8e845e3f61a139989",
+    "mkl_scalapack_lp64.2.dll": "7ebd04ebf6bd0bf78a94d4751ba823da10017427389db3352773ca250dca208b"
+  },
+  "note": "Historical runtime hashes. Machine-specific executable and search paths removed for distribution."
+}
